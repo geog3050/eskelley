@@ -9,7 +9,7 @@ Emma is a fourth-year environmental policy and planning major with minors in env
 The following repository has been created to detail the work that was completed by Emma Skelley in the Fall 2026 Geospatial Programming course at the University of Iowa.
 
 ## Repository Descriptions
-The repository contains the three major coding assignments that were completed in the class, as well as a coding quiz, and the code and workflow for the final group project that was completed by Nina Osbourne, Will Grant, and Emma Skelley.
+The repository contains the three major coding assignments that were completed in the class, as well as a coding quiz, and the code and workflow for the final group project that was completed by Nina Osborne, Will Grant, and Emma Skelley.
 
 The quiz code is mainly a practice of basic python methods and techniques including loops, lists, dictionaries, and if/else statements. 
 The first assignment was designed to practice function building and reproducible code in the form of a pokemon tournament. Once again loops, if/else statements, lists, and call functions were used. 
