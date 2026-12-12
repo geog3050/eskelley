@@ -47,7 +47,7 @@ def fight(participant1, participant2, first2attack):
         winner = 2
     return [winner, rounds]
 def tournament(participants):
-    wins = [0, 0, 0, 0, 0, 0]
+    wins = [0]*len(participants)
     for i in range(len(participants)):
         for j in range (i + 1, len(participants)):
             p1 = participants[i]
