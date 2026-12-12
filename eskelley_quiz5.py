@@ -1,5 +1,5 @@
 #Question 1
-mystr = 'photo'
+mystr = input('enter a string:')
 char_='t'
 if char_ in mystr:
 	print('Yes')
@@ -23,16 +23,18 @@ else:
 
 #Question 4
 depths = {'Creek': 1.2, 'River': 3.5, 'Pond': 0.8, 'Lake': 2.6}
-x = input('please enter test site')
+x = input('please enter test site: ')
 if x in depths:
 	print(f'The water depth at {x} is {depths[x]} meters')
 else:
 	print('The site was not found')
 
 #Question 5
-sites = [['Creek', 1,2], ['River', 3.5], ['Pond', 0.8], ['Lake', 2.6]]
+sites = [['Creek', 1.2], ['River', 3.5], ['Pond', 0.8], ['Lake', 2.6]]
+found = False
 for site in sites:
 	if site[1] > 2:
 		print(site[0], site[1])
-	else:
-		print('No sites have water depths greater than 2 meters')
+		found = True
+if not found:
+	print ("No sites have water depths greater than 2 meters.")
