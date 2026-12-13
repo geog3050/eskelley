@@ -1,4 +1,5 @@
-# Where to live? (title of project)
+# Programming the Perfect Place: Finding Where to Live with Geospatial Programming
+
 
 ## Project Description
 As soon-to-be college graduates, it will be time for us to depart from our native states and move elsewhere in the world to pursue personal and professional endeavors. However, determining where to call home can be a tedious and troublesome hurdle to overcome. There are a myriad of factors that go into selecting a place live, especially when American cities are as vast and complex as they are today. Finding a suitable location that accommodates all the important factors we might desire is daunting and current housing websites do not have the features we are looking for when trying to find these optimal locations. For example, if one is trying to determine out how safe a neighborhood within a city is, one might need to consider how many police stations are within that neighborhood or a given distance. Zillow or apartments.com really only considers price, however, which is an important consideration, but certainly not the only one. In reality, the research which goes into deciding on a place to live requires a lot of time, attention to detail, and even sometimes an in-person visit to the place.
