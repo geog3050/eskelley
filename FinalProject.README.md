@@ -18,13 +18,13 @@ Step 3. This step identifies which field of the neighborhood shapefile is the ne
 
 Step 4. The user is prompted to designate their ratings for each amenity. A conversion is written so that the ratings are inverted to represent the weight. In other words, a rating of 1 becomes a weight of 10 which will be multiplied in the final calculation.
 
-Step 5.
+Step 5. The program displays the average rent of the city and asks the user if they’d prefer to pay at, below, or above that number. Each neighborhood is labelled based upon its status in relation to the average city rent. Neighborhoods are then compared to the user’s budget.
 
-Step 6.
+Step 6. Distance from each neighborhood’s center to the center of the downtown polygon is measured. Distances are split into quantiles, if the downtown polygon has more than one polygon, they are first merged.
 
-Step 7.
+Step 7. A spatial join attaches the NBHD_KEY to every feature that intersects a neighborhood and drops anything outside a neighborhood. This replaces the separate clip, geographic section, and append steps. A park that crosses a neighborhood line is counted in each neighborhood it touches.
 
-Step 8.
+Step 8. Generate Near Table finds the distance from the neighborhood boundary to the nearest facility. These use the full reprojected layers, not clipped ones, so a hospital just outside the city still counts as nearby.
 
 Step 9. This step writes the scoring and puts it into a table that splits each ranking per neighborhood. Points are rescaled so that they all have the same ranked scoring guidelines. Scores are then summed and written back into the geographic mapping layer.
 
