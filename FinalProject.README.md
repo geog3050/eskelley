@@ -42,7 +42,13 @@ The attribute table for the map above shows the score for each neighborhood, the
  <img width="1019" height="91" alt="image" src="https://github.com/user-attachments/assets/ee18263f-b8af-4a60-b996-b27e12464e82" />
 Our results matched our inputs logically. While error messages are built into the code, and display when correctly prompted, there were no other errors that arose and stopped our code from running. Error messages that we did encounter were related to common typos or incorrect inputs that logically did not match the step.
 ## Data Sources
-There were two primary datasets used for our project. The primary source of data for this project utilized the Denver Open Data Catalog managed by the city and county of Denver. Within this data catalog are over 250 data files concerning the city of Denver, including public safety, parks, transportation, health, education, and boundaries. The secondary source we used for the project was Simple Maps which is a third-party database and interactive map builder. This source supplied us with the median rent data. All the data files can be found in the student’s repositories.
+There were two primary datasets used for our project. The primary source of data for this project utilized the Denver Open Data Catalog managed by the city and county of Denver. Within this data catalog are over 250 data files concerning the city of Denver, including public safety, parks, transportation, health, education, and boundaries. The secondary source we used for the project was Simple Maps which is a third-party database and interactive map builder. This source supplied us with the median rent data. All the data files can be found in the student’s repositories or at these links:
+
+Denver Amenity Data:
+https://opendata-geospatialdenver.hub.arcgis.com/ 
+
+Median Rent:
+https://simplemaps.com/city/denver/neighborhoods/rent-median 
 ## Project Members
 The contributing members of this project include Nina Osborne, Will Grant, and Emma Skelley.
 It should be noted that Claude AI was used to help generate and refine the code.
